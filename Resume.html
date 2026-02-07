@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Om Prakash Singh - iOS Developer Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        header {
+            text-align: center;
+            border-bottom: 3px solid #2c3e50;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5em;
+            margin-bottom: 5px;
+        }
+        
+        .job-title {
+            color: #3498db;
+            font-size: 1.3em;
+            font-weight: 600;
+        }
+        
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+            font-size: 0.95em;
+        }
+        
+        .contact-info span {
+            color: #555;
+        }
+        
+        .contact-info a {
+            color: #3498db;
+            text-decoration: none;
+        }
+        
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+        
+        section {
+            margin-bottom: 30px;
+        }
+        
+        h2 {
+            color: #2c3e50;
+            font-size: 1.8em;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        
+        h3 {
+            color: #2c3e50;
+            font-size: 1.3em;
+            margin-bottom: 5px;
+        }
+        
+        h4 {
+            color: #555;
+            font-size: 1.1em;
+            margin-bottom: 10px;
+        }
+        
+        .company-info {
+            color: #555;
+            font-style: italic;
+            margin-bottom: 5px;
+        }
+        
+        .date {
+            color: #777;
+            font-size: 0.9em;
+            margin-bottom: 10px;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill-category {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .skill-category h4 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+        }
+        
+        .skill-category ul {
+            list-style: none;
+            margin-left: 0;
+        }
+        
+        .skill-category li {
+            padding: 5px 0;
+            border-bottom: 1px solid #e0e0e0;
+        }
+        
+        .skill-category li:last-child {
+            border-bottom: none;
+        }
+        
+        .project {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 5px;
+            margin-bottom: 20px;
+            border-left: 4px solid #27ae60;
+        }
+        
+        .project h3 {
+            color: #27ae60;
+        }
+        
+        .project-link {
+            display: inline-block;
+            color: #3498db;
+            text-decoration: none;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+        
+        .project-link:hover {
+            text-decoration: underline;
+        }
+        
+        .project-description {
+            color: #555;
+            margin-bottom: 15px;
+        }
+        
+        .technologies {
+            background: #e8f4f8;
+            padding: 10px;
+            border-radius: 3px;
+            margin-top: 10px;
+        }
+        
+        .technologies strong {
+            color: #2c3e50;
+        }
+        
+        .achievement-list {
+            background: #fff3cd;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 4px solid #ffc107;
+        }
+        
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            
+            .container {
+                box-shadow: none;
+                padding: 20px;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2em;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                gap: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Om Prakash Singh</h1>
+            <div class="job-title">iOS Developer</div>
+            <div class="contact-info">
+                <span>📍 Delhi, India</span>
+                <span>📱 (+91) 8383942039</span>
+                <span>✉️ <a href="mailto:omp7135@gmail.com">omp7135@gmail.com</a></span>
+                <span>🔗 <a href="https://www.linkedin.com/in/om-prakash-singh-1816441a5" target="_blank">LinkedIn Profile</a></span>
+            </div>
+        </header>
+
+        <section>
+            <h2>Professional Summary</h2>
+            <p>Experienced iOS Developer with 4+ years in the software industry, specializing in developing robust applications using Swift, SwiftUI, and UIKit. Proven track record of delivering high-quality mobile applications for government and enterprise clients. Expertise in MVVM architecture, Core Data, REST APIs, and modern iOS development practices.</p>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h4>Programming & Frameworks</h4>
+                    <ul>
+                        <li><strong>Languages:</strong> Swift</li>
+                        <li><strong>UI Frameworks:</strong> UIKit, SwiftUI, Combine</li>
+                        <li><strong>Architecture:</strong> MVVM, MVC</li>
+                        <li><strong>Data Management:</strong> Core Data, URLSession</li>
+                        <li><strong>Location Services:</strong> MapKit, Core Location</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h4>Development Tools & Technologies</h4>
+                    <ul>
+                        <li><strong>APIs:</strong> REST APIs, Alamofire</li>
+                        <li><strong>Security:</strong> Data Encryption/Decryption</li>
+                        <li><strong>Backend:</strong> Firebase, Push Notifications</li>
+                        <li><strong>Version Control:</strong> Git, GitHub</li>
+                        <li><strong>Concurrency:</strong> GCD</li>
+                        <li><strong>Testing:</strong> Unit Testing</li>
+                        <li><strong>Tools:</strong> Xcode, Interface Builder, Instruments</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Professional Experience</h2>
+            
+            <div>
+                <h3>iOS Developer</h3>
+                <div class="company-info">Velocis System Pvt Ltd, Noida</div>
+                <div class="date">January 2023 - Present</div>
+                <ul>
+                    <li>Develop and maintain iOS applications for NIC (National Informatics Centre) clients</li>
+                    <li>Lead team mentoring initiatives to improve code quality and development practices</li>
+                    <li>Manage project timelines and deliverables</li>
+                    <li>Handle direct client communications and requirement gathering</li>
+                    <li>Implement best practices for iOS development and code reviews</li>
+                </ul>
+            </div>
+
+            <div style="margin-top: 25px;">
+                <h3>iOS Developer</h3>
+                <div class="company-info">Mavin Solution Pvt Ltd, Noida</div>
+                <div class="date">October 2020 - January 2023</div>
+                <ul>
+                    <li>Developed in-house product applications for the Manufacturing domain</li>
+                    <li>Worked on Uppwise and other client projects</li>
+                    <li>Contributed to full software development lifecycle from requirements to deployment</li>
+                    <li>Collaborated with cross-functional teams to deliver quality solutions</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Projects</h2>
+            
+            <div class="project">
+                <h3>CAT (Central Administration Tribunal)</h3>
+                <a href="https://apps.apple.com/in/app/cat-central-admin-tribunal/id6502972848" target="_blank" class="project-link">View on App Store →</a>
+                <p class="project-description">Comprehensive case management system enabling real-time updates and tracking of case progress for the Central Administration Tribunal of India.</p>
+                
+                <h4>Key Features:</h4>
+                <ul>
+                    <li>Real-time case record management system</li>
+                    <li>Efficient maintenance and management of records for streamlined case handling</li>
+                    <li>Quick retrieval and archival of case information</li>
+                    <li>Improved access to Tribunal orders and judgments for litigants, lawyers, and the public</li>
+                    <li>Enhanced transparency and accountability in tribunal operations</li>
+                </ul>
+                
+                <h4>Key Responsibilities:</h4>
+                <ul>
+                    <li>Design and develop new features</li>
+                    <li>Conduct code reviews</li>
+                    <li>Requirements gathering and analysis</li>
+                </ul>
+                
+                <div class="technologies">
+                    <strong>Technologies:</strong> Swift, MVVM, Core Data, REST API, UIKit, Data Encryption
+                </div>
+            </div>
+
+            <div class="project">
+                <h3>Rashtrapati Bhavan - iPhone Application</h3>
+                <a href="https://apps.apple.com/in/app/rashtrapati-bhavan/id6557069208" target="_blank" class="project-link">View on App Store →</a>
+                <p class="project-description">Official mobile app of Rashtrapati Bhavan, India's Presidential Estate, providing citizen-centric services and enriching visitor experience.</p>
+                
+                <h4>Key Features:</h4>
+                <ul>
+                    <li>About Us section with comprehensive information</li>
+                    <li>Book Your Visit - Online booking system</li>
+                    <li>My Booking - Booking management</li>
+                    <li>Virtual Tour of the Presidential Estate</li>
+                    <li>AI Photo Search functionality</li>
+                    <li>Latest information from President's Secretariat</li>
+                    <li>Contact Us module</li>
+                </ul>
+                
+                <div class="technologies">
+                    <strong>Technologies:</strong> Swift, Core Data, REST APIs, Alamofire, Data Encryption/Decryption
+                </div>
+            </div>
+
+            <div class="project">
+                <h3>DHC (Delhi High Court)</h3>
+                <a href="https://apps.apple.com/in/app/delhi-high-court/id6748223911" target="_blank" class="project-link">View on App Store →</a>
+                <p class="project-description">Feature-rich iOS application facilitating case management and judicial information access for Delhi High Court.</p>
+                
+                <h4>Key Features:</h4>
+                <ul>
+                    <li>Real-time case status tracking</li>
+                    <li>Case filing and updates</li>
+                    <li>Push notifications for case updates</li>
+                    <li>Live streaming of court proceedings</li>
+                    <li>Comprehensive case tracking system</li>
+                    <li>Real-time notifications for important updates</li>
+                </ul>
+                
+                <h4>Key Responsibilities:</h4>
+                <ul>
+                    <li>Design and develop complete application from scratch</li>
+                    <li>Bug fixing and performance optimization</li>
+                    <li>Requirements gathering and delivery</li>
+                    <li>Close collaboration with end users for feedback and improvements</li>
+                </ul>
+                
+                <div class="technologies">
+                    <strong>Technologies:</strong> Swift, Core Data, REST APIs, SwiftUI, Alamofire, Data Encryption/Decryption
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <h3>Bachelor of Technology (B.Tech) in Computer Science Engineering</h3>
+            <div class="company-info">Dr. A.P.J. Abdul Kalam Technical University, Lucknow</div>
+            <div class="date">2016 - 2020</div>
+        </section>
+
+        <section>
+            <h2>Achievements</h2>
+            <div class="achievement-list">
+                <ul>
+                    <li>Multiple appreciations received from clients for exceptional work quality</li>
+                    <li>Developer swags earned through Open Source contributions</li>
+                    <li>Successfully delivered multiple government projects with high user satisfaction</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Languages</h2>
+            <ul>
+                <li><strong>English:</strong> Professional proficiency</li>
+                <li><strong>Hindi:</strong> Native proficiency</li>
+            </ul>
+        </section>
+
+        <footer style="text-align: center; margin-top: 40px; padding-top: 20px; border-top: 1px solid #ddd; color: #777; font-size: 0.9em;">
+            <p>Resume last updated: February 2026</p>
+        </footer>
+    </div>
+</body>
+</html>
